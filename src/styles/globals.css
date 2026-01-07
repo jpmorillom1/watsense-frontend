@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #0B5D5D;
+  --background: #F4F6F8;
+  --accent: #2ECC71;
+  --status-normal: #2ECC71;
+  --status-warning: #F39C12;
+  --status-danger: #E74C3C;
+  --status-learning: #95A5A6;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--background);
+  color: #2C3E50;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+p {
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
