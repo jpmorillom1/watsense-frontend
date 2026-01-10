@@ -45,7 +45,7 @@ export default function AppLayout({ onLogout }: AppLayoutProps) {
         <div className="p-6 border-b border-[#0B5D5D]/30">
           <div className="flex items-center gap-2">
             <Droplets className="w-8 h-8" />
-            <span className="text-xl font-bold">AquaGuard</span>
+            <span className="text-xl font-bold">WatSense</span>
           </div>
         </div>
 

@@ -33,7 +33,7 @@ export default function Login({ onLogin }: LoginProps) {
 
           <div className="flex items-center gap-2 mb-8">
             <Droplet className="w-8 h-8 text-[#0B5D5D]" />
-            <span className="text-2xl font-bold text-[#0B5D5D]">AquaGuard</span>
+            <span className="text-2xl font-bold text-[#0B5D5D]">WatSense</span>
           </div>
 
           <div className="bg-white rounded-2xl shadow-lg p-8">

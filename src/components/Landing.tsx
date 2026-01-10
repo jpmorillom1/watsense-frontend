@@ -13,7 +13,7 @@ export default function Landing() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Droplet className="w-8 h-8 text-[#0B5D5D]" />
-            <span className="text-xl font-bold text-[#0B5D5D]">AquaGuard</span>
+            <span className="text-xl font-bold text-[#0B5D5D]">WatSense</span>
           </div>
           <nav className="hidden md:flex items-center gap-8">
             <a href="#how-it-works" className="text-gray-600 hover:text-[#0B5D5D]">How It Works</a>
@@ -200,7 +200,7 @@ export default function Landing() {
             <div>
               <div className="flex items-center gap-2 mb-4">
                 <Droplet className="w-6 h-6" />
-                <span className="font-bold">AquaGuard</span>
+                <span className="font-bold">WatSense</span>
               </div>
               <p className="text-sm text-gray-300">
                 AI-powered water monitoring for a sustainable future.
@@ -232,7 +232,7 @@ export default function Landing() {
             </div>
           </div>
           <div className="border-t border-[#0B5D5D]/30 mt-8 pt-8 text-center text-sm text-gray-300">
-            © 2026 AquaGuard. Built for environmental innovation.
+            © 2026 WatSense. Built for environmental innovation.
           </div>
         </div>
       </footer>
